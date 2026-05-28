@@ -350,5 +350,12 @@ const ART = [
         date: "2025",
         medium: "Acrylic",
         description: "My Final Exam painting for GCSE art, which was a joy to do. I planned everything out well and was perfectly on time for each step in the painting, so I finished the last details as the exam ended. Absolutely one of my favourite paintings I have done so far."
+    },
+    {
+        file: "Uncle Rob.png",
+        title: "Uncle Rob",
+        date: "2026",
+        medium: "Krita on Huion drawing tablet",
+        description: "A digital painting of my Uncle Rob working on his combine harvester, made as a birthday present for him."
     }
 ];
