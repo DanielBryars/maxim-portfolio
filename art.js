@@ -377,6 +377,6 @@ const ART = [
         title: "Yeorum Sketch",
         date: "2026",
         medium: "Krita on Huion drawing tablet",
-        description: "1 hour painting of the character Yeorum from the Korean fantasy series 'Kidnapped Dragons', which is way too depressing for what it initially seems. I really enjoyed this since I don't usually design how a character looks, and this facial perspective was particularly hard and satisfying in equal measures."
+        description: "For this painting I tried to be as loose as possible, and after the sketch I limited myself to 1 hour of painting. This is how I imagine Yeorum from the Korean fantasy webnovel 'Kidnapped Dragons' looks — I really enjoyed this since I don't usually design how a character looks, and this facial perspective was particularly hard and satisfying in equal measures."
     }
 ];
