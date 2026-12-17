@@ -1,4 +1,4 @@
-// Build the gallery — two shuffled pools of all 50 pieces, one after the other.
+// Build the gallery — every piece once, in a random order.
 const gallery = document.getElementById('gallery');
 const THUMB_WIDTHS = [400, 800, 1600];
 
@@ -34,8 +34,7 @@ function makeTile(piece) {
     return tile;
 }
 
-// Pool 1 then Pool 2 — each is a full shuffled set of all pieces.
-shuffle(ART).concat(shuffle(ART)).forEach(piece => {
+shuffle(ART).forEach(piece => {
     gallery.appendChild(makeTile(piece));
 });
 
