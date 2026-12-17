@@ -357,5 +357,26 @@ const ART = [
         date: "2026",
         medium: "Krita on Huion drawing tablet",
         description: "A digital painting of my Uncle Rob working on his combine harvester, made as a birthday present for him."
+    },
+    {
+        file: "Erin Solstice.png",
+        title: "Erin Solstice",
+        date: "2026",
+        medium: "Krita on Huion drawing tablet",
+        description: "This isn't based on any references, but rather on a scene from one of my favourite recent book series: The Wandering Inn. Brilliant, emotional, slow burn story, and I loved this scene so much I had to draw it."
+    },
+    {
+        file: "Valceif in the snow.png",
+        title: "Runner in the Snow",
+        date: "2026",
+        medium: "Krita on Huion drawing tablet",
+        description: "A scene from the book series 'The Wandering Inn'. So I could fit it onto my Christmas cards this year, I had to take out the dead character... The background in this was based off of the cover for book 2 part 2, Immortal Games."
+    },
+    {
+        file: "Yeorum Sketch.png",
+        title: "Yeorum Sketch",
+        date: "2026",
+        medium: "Krita on Huion drawing tablet",
+        description: "1 hour painting of the character Yeorum from the Korean fantasy series 'Kidnapped Dragons', which is way too depressing for what it initially seems. I really enjoyed this since I don't usually design how a character looks, and this facial perspective was particularly hard and satisfying in equal measures."
     }
 ];
